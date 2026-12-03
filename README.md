@@ -16,7 +16,7 @@
 
 Final-year Electronics and Telecommunication Engineering student specializing in embedded systems, IoT, and real-time firmware development. Experienced in building hardware-software systems across microcontrollers (ESP32, PIC18F4550), FPGAs (Spartan-7), and cloud-connected IoT platforms. Comfortable working close to the hardware — from interrupt-driven firmware and RTOS scheduling to digital logic design and computer-vision-based control systems.
 
-Currently seeking **full-time and internship opportunities** in embedded systems, IoT, or firmware engineering. Open to relocation and remote work.
+Currently seeking **full-time and internship opportunities** in embedded systems, IoT, or firmware engineering, AIML, Cloud Technoglogies,Data Analysis. Open to relocation and remote work.
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/akshit-mathur-429331293) · [mathur.aksh2712@gmail.com](mailto:mathur.aksh2712@gmail.com)
 
